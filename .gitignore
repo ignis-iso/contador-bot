@@ -1,0 +1,7 @@
+.env
+.venv/
+state.json
+state.tmp
+__pycache__/
+.commands_sync.json
+*.pyc

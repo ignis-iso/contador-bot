@@ -1,0 +1,12 @@
+[Unit]
+Description=O Contador (bot de Discord)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/contador-bot
+ExecStart=%h/contador-bot/.venv/bin/python bot.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
